@@ -1,0 +1,34 @@
+.container{
+    width: 1120px;
+    display: flex;
+    gap: 93px;
+    justify-content: space-around;
+    align-items: center ;
+    margin: auto;
+
+}
+.leftSection{
+    width: 517px;
+    height: 255px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.leftSection h1{
+    font-family:var(--fontFamilyPu);
+    color: var(--textParagrap1);
+    width: 517px;
+    font-size: 42px;
+    font-weight: 700;
+    margin: 0;
+
+}
+.leftSection p{
+    font-family: var(--fontFamilyRo);
+    color: var(--textParagrap2);
+    width: 442px;
+    margin: 0;
+}
+.spanStyle{
+    color: var(--Secondary);
+}

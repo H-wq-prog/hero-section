@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --display: flex;
+    --Secondary: #01A84D;
+    --textParagrap1: #275C45;
+    --textParagrap2: #727272;
+    --fontFamilyRo: 'Roboto', sans-serif;
+    --fontFamilyPu: "Plus Jakarta Sans", sans-serif;
+    --title-color: #275C45;
+}
+
+.title {
+    font-size: 48px;
+    color: var(--textParagrap1);
+    font-family: var(--fontFamilyRo);
+    margin: 0;
+}
+
+.mainContainer {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.buttonDifalt {
+    color: white;
+    background-color: var(--Secondary);
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    font-family: var(--fontFamilyRo);
+    text-align: center;
+}

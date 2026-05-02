@@ -1,0 +1,56 @@
+.container {
+    height: 88px;
+    width: 1440px;
+    margin: auto;
+}
+
+.container,
+.linksLayout {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 63px;
+}
+
+.links ul {
+    display: flex;
+    gap: 28px;
+}
+
+.links ul li {
+    list-style: none;
+
+}
+
+.links ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: var(--fontFamilyRo);
+
+
+}
+
+.links ul li a:hover {
+
+    color: var(--Secondary);
+}
+
+.buttom button {
+
+    width: 97px;
+    height: 38px;
+}
+
+.buttom .reg {
+    color: var(--Secondary);
+    background-color: transparent;
+    font-weight: 700;
+    border: none;
+}
+
+
+
+.style.imageLogo {
+    width: 148px;
+    height: 55px;
+}

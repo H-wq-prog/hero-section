@@ -1,0 +1,39 @@
+.container {
+    display: flex;
+    width: 1120px;
+    height: 168ps;
+    margin: auto;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.card {
+    text-align: center;
+    background-color: white;
+    border-radius: 16px;
+    width: 360px;
+    height: 168px;
+    box-shadow: 10px 10px 20px -5px hsla(219, 88%, 19%, 6%);
+    font-family: var(--fontFamilyRo);
+}
+
+.card h2 {
+    font-size: 40px;
+    color: var(--Secondary);
+    font-weight: 700;
+    margin: 0;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin: 10px;
+    color: #262626;
+    font-weight: 500;
+}
+
+.card p {
+    font-size: 14px;
+    color: #727272;
+    font-weight: 400;
+
+}
